@@ -1,0 +1,17 @@
+{
+  "engine": "webkit",
+  "idleMs": 30095,
+  "returnMs": 12142,
+  "errors": [],
+  "tests": [
+    "QR loopback",
+    "offline play after load",
+    "touch all 6",
+    "flip and hint locks",
+    "rotate with zoom",
+    "correct + incorrect",
+    "SEM tabs",
+    "next + retry",
+    "session reset"
+  ]
+}

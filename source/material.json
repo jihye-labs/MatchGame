@@ -1,0 +1,108 @@
+{
+ "rounds": [
+  {
+   "name": "하이니켈",
+   "suffix": "NCMA 양극재",
+   "kind": "양극재",
+   "level": 1,
+   "spec": "니켈 80~90% · 알루미늄 첨가",
+   "detail": "알루미늄을 더해 열안정성을 높인 양극재입니다.",
+   "figure": "1k",
+   "ref": 0,
+   "use": "더 안정적인 배터리",
+   "effect": "전기차 배터리가 뜨거워지면 어떨까요?",
+   "application": "양극재에 알루미늄을 더해 열 안정성을 높입니다."
+  },
+  {
+   "name": "천연흑연",
+   "suffix": "음극재",
+   "kind": "음극재",
+   "level": 1,
+   "spec": "천연흑연 · 표준형",
+   "detail": "천연흑연을 구형으로 가공해 만든 음극재입니다.",
+   "figure": "3b",
+   "ref": 2,
+   "use": "에너지를 담는 흑연",
+   "effect": "충전할 때 리튬 이온은 어디로 갈까요?",
+   "application": "음극재의 흑연 층 사이로 리튬 이온이 들어갑니다."
+  },
+  {
+   "name": "고전압 미드니켈",
+   "suffix": "단결정",
+   "kind": "양극재",
+   "level": 2,
+   "spec": "니켈 60% 내외 · 고전압",
+   "detail": "고전압에서 사용할 수 있도록 설계한 단결정 양극재입니다.",
+   "figure": "2b",
+   "ref": 1,
+   "use": "성능과 비용의 균형",
+   "effect": "일상의 이동을 위한 전기차 배터리",
+   "application": "니켈 함량을 낮추고 높은 전압으로 에너지 밀도를 보완합니다."
+  },
+  {
+   "name": "울트라 하이니켈",
+   "suffix": "단결정",
+   "kind": "양극재",
+   "level": 3,
+   "spec": "니켈 95% 이상 · 단결정",
+   "detail": "주행거리 향상을 위해 니켈 함량을 높인 양극재입니다.",
+   "figure": "2b",
+   "ref": 1,
+   "use": "한 번 충전으로 더 멀리",
+   "effect": "전기차의 주행 거리를 늘리려면?",
+   "application": "니켈 비중을 높여 배터리가 더 많은 에너지를 담도록 돕습니다."
+  },
+  {
+   "name": "저팽창 천연흑연",
+   "suffix": "음극재",
+   "kind": "음극재",
+   "level": 3,
+   "spec": "천연흑연 · 저팽창 구조",
+   "detail": "충전과 방전을 반복할 때 팽창을 줄이도록 구조를 개선했습니다.",
+   "figure": "3c",
+   "ref": 2,
+   "use": "오래 쓰는 배터리",
+   "effect": "충전과 방전을 수없이 반복해도",
+   "application": "흑연 구조를 개선해 충전할 때 입자가 부푸는 정도를 줄입니다."
+  },
+  {
+   "name": "고밀도 인조흑연",
+   "suffix": "음극재",
+   "kind": "음극재",
+   "level": 3,
+   "spec": "인조흑연 · 고밀도 구조",
+   "detail": "흑연 입자를 치밀하게 배치해 충전 성능을 높이는 소재입니다.",
+   "figure": "2d",
+   "ref": 3,
+   "use": "더 빠른 전기차 충전",
+   "effect": "충전소에서 기다리는 시간을 줄이려면?",
+   "application": "인조흑연의 입자 구조를 조절해 급속 충전 성능을 높입니다."
+  }
+ ],
+ "refs": [
+  [
+   "Agus Purwanto et al. (2024)",
+   "The Optimization of Nickel-Rich Cathode-Material Production on a Pilot Plant Scale",
+   "10.3390/pr12040685",
+   "NMC811"
+  ],
+  [
+   "Yu-Sheng Chen, Elena Tchernychova, Samo Hočevar, Robert Dominko & Władysław Wieczorek (2025)",
+   "Comparative Analysis of Synthesis Routes and Aluminum Doping Effects on Nickel-Manganese-Cobalt Type Cathode Material",
+   "10.3390/batteries11020072",
+   "NMC811"
+  ],
+  [
+   "Steffen Fischer, Stefan Doose, Jannes Müller, Christian Höfels & Arno Kwade (2023)",
+   "Impact of Spheroidization of Natural Graphite on Fast-Charging Capability of Anodes for LIB",
+   "10.3390/batteries9060305",
+   "천연흑연"
+  ],
+  [
+   "Gang-Ho Lee et al. (2024)",
+   "A Shortened Process of Artificial Graphite Manufacturing for Anode Materials in Lithium-Ion Batteries",
+   "10.3390/pr12122709",
+   "인조흑연"
+  ]
+ ]
+}

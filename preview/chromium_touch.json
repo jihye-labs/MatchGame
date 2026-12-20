@@ -1,0 +1,17 @@
+{
+  "engine": "chromium",
+  "idleMs": 30029,
+  "returnMs": 12130,
+  "errors": [],
+  "tests": [
+    "QR loopback",
+    "offline play after load",
+    "touch all 6",
+    "flip and hint locks",
+    "rotate with zoom",
+    "correct + incorrect",
+    "SEM tabs",
+    "next + retry",
+    "session reset"
+  ]
+}
